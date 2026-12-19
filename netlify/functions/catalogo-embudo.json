@@ -1,0 +1,547 @@
+{
+ "BOOKS": {
+  "L01": {
+   "t": "La Ruta Maestra hacia la Certificación PMP: Guía Práctica para Profesionales Exitosos",
+   "s": "La Ruta Maestra hacia la Certificación PMP",
+   "u": "https://www.amazon.com/dp/B0DWPB9MML",
+   "l": "es"
+  },
+  "L02": {
+   "t": "CFA: El Camino Certificado Hacia el Éxito Financiero Global",
+   "s": "CFA: El Camino Certificado al Éxito Financiero Global",
+   "u": "https://www.amazon.com/dp/B0DWT17LCJ",
+   "l": "es"
+  },
+  "L03": {
+   "t": "AWS Solutions Architect Associate: Certifícate y Transforma tu Carrera en la Nube",
+   "s": "AWS Solutions Architect Associate",
+   "u": "https://www.amazon.com/dp/B0DWT8XXXD",
+   "l": "es"
+  },
+  "L04": {
+   "t": "MBA Rediseñado: Aprende, Lidera y Triunfa con las Estrategias que Funcionan Hoy",
+   "s": "MBA Rediseñado",
+   "u": "https://www.amazon.com/dp/B0F5QR9FNZ",
+   "l": "es"
+  },
+  "L05": {
+   "t": "Arquitectura de Soluciones para Líderes Tecnológicos: Diseña, Escala y Transforma",
+   "s": "Arquitectura de Soluciones para Líderes Tecnológicos",
+   "u": "https://www.amazon.com/dp/B0F5NWGYNY",
+   "l": "es"
+  },
+  "L06": {
+   "t": "Domina la Era de la Inteligencia Artificial Generativa: La Guía Definitiva para Data Scientists del Futuro",
+   "s": "Domina la Era de la Inteligencia Artificial Generativa",
+   "u": "https://www.amazon.com/dp/B0F5NV8NY5",
+   "l": "es"
+  },
+  "L07": {
+   "t": "El ABC de la Innovación Minera",
+   "s": "El ABC de la Innovación Minera",
+   "u": "https://www.amazon.com/dp/B08W8G9J9J",
+   "l": "es"
+  },
+  "L08": {
+   "t": "Tecnología Minera en Acción: Guía Completa para Instalar, Automatizar y Sostener Soluciones con Data e Inteligencia Artificial",
+   "s": "Tecnología Minera en Acción",
+   "u": "https://www.amazon.com/dp/B0F59MNMN2",
+   "l": "es"
+  },
+  "L09": {
+   "t": "La Transformación Digital y la Minería 4.0: La guía de todo profesional del futuro",
+   "s": "La Transformación Digital y la Minería 4.0",
+   "u": "https://www.amazon.com/dp/B08XGDJWF6",
+   "l": "es"
+  },
+  "L10": {
+   "t": "Liderando Start Ups del Futuro: La guía para ser un emprendedor exitoso",
+   "s": "Liderando Start Ups del Futuro",
+   "u": "https://www.amazon.com/dp/B08XHDW2P5",
+   "l": "es"
+  },
+  "L11": {
+   "t": "ABC of the Mining Innovation",
+   "s": "ABC of the Mining Innovation",
+   "u": "https://www.amazon.com/dp/B08XLMDF6S",
+   "l": "en"
+  },
+  "L12": {
+   "t": "All About Digital Transformation and the Mining 4.0",
+   "s": "All About Digital Transformation and the Mining 4.0",
+   "u": "https://www.amazon.com/dp/B08XLMLDQW",
+   "l": "en"
+  },
+  "L13": {
+   "t": "Leading Start Ups of the Future: The guide to being a successful entrepreneur",
+   "s": "Leading Start Ups of the Future",
+   "u": "https://www.amazon.com/dp/B08XJV1222",
+   "l": "en"
+  },
+  "L14": {
+   "t": "The Master Path to PMP Certification: A Practical Guide for Successful Professionals",
+   "s": "The Master Path to PMP Certification",
+   "u": "https://www.amazon.com/dp/B0DWM13M4P",
+   "l": "en"
+  },
+  "L15": {
+   "t": "CFA: The Certified Path to Global Financial Success",
+   "s": "CFA: The Certified Path to Global Financial Success",
+   "u": "https://www.amazon.com/dp/B0DWQM4B7Z",
+   "l": "en"
+  },
+  "L16": {
+   "t": "Mining Technology in Action: A Complete Guide to Installing, Automating, and Sustaining Solutions with Data and Artificial Intelligence",
+   "s": "Mining Technology in Action",
+   "u": "https://www.amazon.com/dp/B0F3VB8K2N",
+   "l": "en"
+  },
+  "L17": {
+   "t": "Master the Age of Generative Artificial Intelligence: The Ultimate Guide for Data Scientists of the Future",
+   "s": "Master the Age of Generative AI",
+   "u": "https://www.amazon.com/dp/B0F5NTJ55Q",
+   "l": "en"
+  },
+  "L18": {
+   "t": "Solutions Architecture for Technology Leaders: Design, Scale, and Transform",
+   "s": "Solutions Architecture for Technology Leaders",
+   "u": "https://www.amazon.com/dp/B0F5QKYCJV",
+   "l": "en"
+  },
+  "L19": {
+   "t": "MBA Redesigned: Learn, Lead, and Succeed with Strategies That Work Today",
+   "s": "MBA Redesigned",
+   "u": "https://www.amazon.com/dp/B0F4ZMBB8W",
+   "l": "en"
+  },
+  "L20": {
+   "t": "AWS Solutions Architect Associate: Get Certified and Transform Your Career in the Cloud",
+   "s": "AWS Solutions Architect Associate",
+   "u": "https://www.amazon.com/dp/B0DWTB2V3R",
+   "l": "en"
+  },
+  "L21": {
+   "t": "CEO Aumentado: Cómo líderes, emprendedores y profesionales pueden convertir la IA en estrategia y ventaja competitiva real",
+   "s": "CEO Aumentado",
+   "u": "https://www.amazon.com/dp/B0GYTJ466Y",
+   "l": "es"
+  },
+  "L22": {
+   "t": "Chief AI Officer: El nuevo líder de la empresa inteligente",
+   "s": "Chief AI Officer",
+   "u": "https://www.amazon.com/dp/B0GYZYK1G7",
+   "l": "es"
+  },
+  "L23": {
+   "t": "The AI Growth Operating System: How Leaders Build Agentic Workflows, Data Foundations, and New Revenue Engines",
+   "s": "The AI Growth Operating System",
+   "u": "https://www.amazon.com/dp/B0H2KJ15ZX",
+   "l": "en"
+  },
+  "L24": {
+   "t": "Designing Robots for Mining: The Engineering Handbook for Autonomous Drilling, Hauling, Inspection and Underground Robotics",
+   "s": "Designing Robots for Mining",
+   "u": "https://www.amazon.com/dp/B0H3891219",
+   "l": "en"
+  },
+  "L25": {
+   "t": "The Digital Twin Mine: How AI, Real-Time Data, and Operational Intelligence Are Redefining Productivity, Safety, and Profitability in Mining",
+   "s": "The Digital Twin Mine",
+   "u": "https://www.amazon.com/dp/B0H381YN82",
+   "l": "en"
+  },
+  "L26": {
+   "t": "Battery-Electric Underground Mining: Engineering the Diesel-Free Mine",
+   "s": "Battery-Electric Underground Mining",
+   "u": "https://www.amazon.com/dp/B0H3CDGH5F",
+   "l": "en"
+  },
+  "L27": {
+   "t": "Open-Pit IoT Revolution: How Satellites, Drones, 5G and Edge AI Are Rewiring the World's Largest Open-Pit Mines",
+   "s": "Open-Pit IoT Revolution",
+   "u": "https://www.amazon.com/dp/B0H3CS4K38",
+   "l": "en"
+  },
+  "L28": {
+   "t": "El Ingeniero MLOps: Cómo llevar Machine Learning a producción con sistemas confiables, seguros, escalables y rentables",
+   "s": "El Ingeniero MLOps",
+   "u": "https://www.amazon.com/dp/B0H482Q8VW",
+   "l": "es"
+  },
+  "L29": {
+   "t": "El Manual del Arquitecto Cloud: Diseña sistemas seguros, escalables y rentables para liderar decisiones cloud de alto impacto",
+   "s": "El Manual del Arquitecto Cloud",
+   "u": "https://www.amazon.com/dp/B0H47SNCWQ",
+   "l": "es"
+  },
+  "L30": {
+   "t": "El Ingeniero de IA: Construye aplicaciones GenAI de producción con LLMs, RAG y agentes",
+   "s": "El Ingeniero de IA",
+   "u": "https://www.amazon.com/dp/B0H47SQ4SK",
+   "l": "es"
+  },
+  "L31": {
+   "t": "Arquitecturas de IA para Minería: De datos de flota a operaciones mineras más seguras, inteligentes, productivas y sostenibles",
+   "s": "Arquitecturas de IA para Minería",
+   "u": "https://www.amazon.com/dp/B0H486RBQS",
+   "l": "es"
+  },
+  "L32": {
+   "t": "From Control Room to Autonomous Mine: Building the Integrated Remote Operations Center That Runs Mines Without People",
+   "s": "From Control Room to Autonomous Mine",
+   "u": "https://www.amazon.com/dp/B0GXSXT8BN",
+   "l": "en"
+  },
+  "L33": {
+   "t": "The Underground Connected Mine: Architecting IoT, Private 5G Networks, and Real-Time Intelligence for the Deepest Mines on Earth",
+   "s": "The Underground Connected Mine",
+   "u": "https://www.amazon.com/dp/B0GX377FKH",
+   "l": "en"
+  },
+  "L34": {
+   "t": "Centro Integrado de Operaciones para Minería: La Revolución Silenciosa que Está Redefiniendo la Minería Global",
+   "s": "Centro Integrado de Operaciones para Minería",
+   "u": "https://www.amazon.com/dp/B0H2SY42BP",
+   "l": "es"
+  },
+  "L35": {
+   "t": "The AI Digital Wealth Factory: How to Build, Automate and Monetize Digital Products with Agentic AI",
+   "s": "The AI Digital Wealth Factory",
+   "u": "https://www.amazon.com/dp/B0H1MQ27TL",
+   "l": "en"
+  },
+  "L36": {
+   "t": "Google Cloud Engineer: Guía completa para aprobar la certificación Associate Cloud Engineer (ACE)",
+   "s": "Google Cloud Engineer",
+   "u": "https://www.amazon.com/dp/B0H4HPWHMG",
+   "l": "es"
+  },
+  "L37": {
+   "t": "Domina Azure y Certifícate Rápido: La guía total para aprobar el examen AZ-104",
+   "s": "Domina Azure y Certifícate Rápido",
+   "u": "https://www.amazon.com/dp/B0H4HS7VKJ",
+   "l": "es"
+  },
+  "L38": {
+   "t": "Space Mining Engineering: Extracting Lunar, Asteroidal, and Martian Resources",
+   "s": "Space Mining Engineering",
+   "u": "https://www.amazon.com/dp/B0H4N9YHCQ",
+   "l": "en"
+  },
+  "L39": {
+   "t": "Deep-Sea Mining 2030: The Engineering, Economics, and Ethics of Extracting Minerals from the Ocean Floor",
+   "s": "Deep-Sea Mining 2030",
+   "u": "https://www.amazon.com/dp/B0H4NDH523",
+   "l": "en"
+  },
+  "L40": {
+   "t": "Maintenance Data Scientist: The Career Playbook for the Highest-Paid, Most In-Demand Hybrid Role in Mining and Heavy Industry",
+   "s": "Maintenance Data Scientist",
+   "u": "https://www.amazon.com/dp/B0H63XQQRJ",
+   "l": "en"
+  },
+  "L41": {
+   "t": "Computer Vision for Mine Safety: How Cameras, Foundation Models, and Real-Time AI Are Eliminating the Most Dangerous Moments in Mining",
+   "s": "Computer Vision for Mine Safety",
+   "u": "https://www.amazon.com/dp/B0H63S13SL",
+   "l": "en"
+  },
+  "L42": {
+   "t": "VIBE CODING: The Professional System for Building, Shipping, and Scaling Software with AI Agents",
+   "s": "VIBE CODING",
+   "u": "https://www.amazon.com/dp/B0H6RB9BQM",
+   "l": "en"
+  },
+  "L43": {
+   "t": "AWS Cloud Architect Blueprint: Diseña arquitecturas cloud seguras, resilientes, escalables y eficientes en Amazon Web Services",
+   "s": "AWS Cloud Architect Blueprint",
+   "u": "https://www.amazon.com/dp/B0H6RBYZQY",
+   "l": "es"
+  },
+  "L44": {
+   "t": "IA para Crecimiento y Ventas Exponenciales: Cómo construir sistemas de marketing, ventas y experiencia del cliente con inteligencia artificial para convertir estrategia en ingresos",
+   "s": "IA para Crecimiento y Ventas Exponenciales",
+   "u": "https://www.amazon.com/dp/B0H6R4HYQK",
+   "l": "es"
+  },
+  "L45": {
+   "t": "Data to Dollars: Cómo convertir datos e inteligencia artificial en decisiones que generan dinero",
+   "s": "Data to Dollars",
+   "u": "https://www.amazon.com/dp/B0H6RB7VXK",
+   "l": "es"
+  },
+  "L46": {
+   "t": "Loop Engineering: Diseña bucles de agentes de IA que trabajan, observan, deciden y mejoran por ti",
+   "s": "Loop Engineering",
+   "u": "https://www.amazon.com/dp/B0H6RBJ8CL",
+   "l": "es"
+  },
+  "L47": {
+   "t": "AI Mineral Exploration: How Artificial Intelligence Is Finding the Critical Minerals That Will Power the Next Century",
+   "s": "AI Mineral Exploration",
+   "u": "https://www.amazon.com/dp/B0H72W5BBY",
+   "l": "en"
+  },
+  "L48": {
+   "t": "Arquitectura de Soluciones en la Era Cloud: De requisitos claros a sistemas escalables, seguros y listos para negocio",
+   "s": "Arquitectura de Soluciones en la Era Cloud",
+   "u": "https://www.amazon.com/dp/B0H7636BT1",
+   "l": "es"
+  },
+  "L49": {
+   "t": "Generative AI for Mining: How LLMs, Vision Models, and Agentic AI Are Rewriting the Rules of Mineral Extraction",
+   "s": "Generative AI for Mining",
+   "u": "https://www.amazon.com/dp/B0H7672M87",
+   "l": "en"
+  }
+ },
+ "PACKS": {
+  "constructor-ia": {
+   "t": "Pack Constructor IA",
+   "ids": [
+    "L42",
+    "L46",
+    "L30",
+    "L44",
+    "L45"
+   ]
+  },
+  "mineria-4-0": {
+   "t": "Pack Mineria 4.0",
+   "ids": [
+    "L49",
+    "L47",
+    "L41",
+    "L40",
+    "L25"
+   ]
+  },
+  "arquitecto-cloud": {
+   "t": "Pack Arquitecto Cloud",
+   "ids": [
+    "L43",
+    "L48",
+    "L29",
+    "L20",
+    "L36"
+   ]
+  }
+ },
+ "INTEREST": {
+  "IA Aplicada": [
+   "L42",
+   "L30",
+   "L23"
+  ],
+  "AWS & Cloud": [
+   "L20",
+   "L43",
+   "L36"
+  ],
+  "Mineria 4.0": [
+   "L08",
+   "L34",
+   "L31"
+  ],
+  "Certificaciones": [
+   "L01",
+   "L14",
+   "L37"
+  ],
+  "Liderazgo tecnologico": [
+   "L22",
+   "L21",
+   "L05"
+  ]
+ },
+ "RELATED": {
+  "L01": [
+   "L03",
+   "L37"
+  ],
+  "L14": [
+   "L20",
+   "L15"
+  ],
+  "L03": [
+   "L01",
+   "L37"
+  ],
+  "L20": [
+   "L14",
+   "L15"
+  ],
+  "L37": [
+   "L01",
+   "L03"
+  ],
+  "L36": [
+   "L01",
+   "L03"
+  ],
+  "L02": [
+   "L01",
+   "L03"
+  ],
+  "L15": [
+   "L14",
+   "L20"
+  ],
+  "L22": [
+   "L30",
+   "L46"
+  ],
+  "L30": [
+   "L22",
+   "L46"
+  ],
+  "L46": [
+   "L22",
+   "L30"
+  ],
+  "L28": [
+   "L22",
+   "L30"
+  ],
+  "L29": [
+   "L22",
+   "L30"
+  ],
+  "L42": [
+   "L35",
+   "L23"
+  ],
+  "L35": [
+   "L42",
+   "L23"
+  ],
+  "L23": [
+   "L42",
+   "L35"
+  ],
+  "L45": [
+   "L44",
+   "L21"
+  ],
+  "L44": [
+   "L45",
+   "L21"
+  ],
+  "L21": [
+   "L45",
+   "L44"
+  ],
+  "L04": [
+   "L45",
+   "L44"
+  ],
+  "L10": [],
+  "L25": [
+   "L41",
+   "L38"
+  ],
+  "L41": [
+   "L25",
+   "L38"
+  ],
+  "L38": [
+   "L25",
+   "L41"
+  ],
+  "L39": [
+   "L25",
+   "L41"
+  ],
+  "L40": [
+   "L25",
+   "L41"
+  ],
+  "L17": [
+   "L42",
+   "L35"
+  ],
+  "L19": [
+   "L18"
+  ],
+  "L18": [
+   "L19"
+  ],
+  "L13": [],
+  "L05": [
+   "L45",
+   "L44"
+  ],
+  "L06": [
+   "L22",
+   "L30"
+  ],
+  "L07": [
+   "L08",
+   "L09"
+  ],
+  "L08": [
+   "L07",
+   "L09"
+  ],
+  "L09": [
+   "L07",
+   "L08"
+  ],
+  "L11": [
+   "L25",
+   "L41"
+  ],
+  "L12": [
+   "L25",
+   "L41"
+  ],
+  "L16": [
+   "L25",
+   "L41"
+  ],
+  "L24": [
+   "L25",
+   "L41"
+  ],
+  "L26": [
+   "L25",
+   "L41"
+  ],
+  "L27": [
+   "L25",
+   "L41"
+  ],
+  "L31": [
+   "L07",
+   "L08"
+  ],
+  "L32": [
+   "L25",
+   "L41"
+  ],
+  "L33": [
+   "L25",
+   "L41"
+  ],
+  "L34": [
+   "L07",
+   "L08"
+  ],
+  "L43": [
+   "L01",
+   "L03"
+  ],
+  "L47": [
+   "L25",
+   "L41"
+  ],
+  "L48": [
+   "L22",
+   "L30"
+  ],
+  "L49": [
+   "L25",
+   "L41"
+  ]
+ }
+}
